@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\ado_1\OneDrive\Escritorio\WS_PRAC_T1\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+3969945245.index
+367957676.index
